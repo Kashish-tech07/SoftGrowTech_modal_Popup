@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn skills</title>
+    <link rel="stylesheet" href="tie.css">
+</head>
+<body>
+    <!--Navbar-->
+    <nav>
+        <div class="logo">StudyHub</div>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Courses</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+        <button id="loginBtn">Login</button>
+    </nav>
+    <!--Hero Section-->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Learn New Skills Online</h1>
+            <p>
+                Explore courses, improve your knowledge and build ypur future with StudyHub
+            </p>
+            <button class="explorebtn">Explore Courses</button>
+        </div>
+    </section>
+    <!--Login Modal-->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal">
+            <span class="close-btn" id="closeBtn">&times;</span>
+            <h2>Login</h2>
+            <form id="loginForm">
+                <input type="email" placeholder="Enter Email" required>
+                <input type="password" placeholder="Enter Password" required>
+                <button type="submit">Login</button>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
